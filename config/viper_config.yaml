@@ -1,0 +1,14 @@
+/**:
+  ros__parameters:
+    num_sensors: 5
+    
+    # Sensor names (use dot notation)
+    sensor_names.1: "thumb"
+    sensor_names.2: "index"
+    sensor_names.3: "middle"
+    sensor_names.4: "ring"
+    sensor_names.5: "pinky"
+    
+    frame_id: "viper_base"
+    topic_prefix: "/viper/hand"
+    cpp_sdk_path: ""
